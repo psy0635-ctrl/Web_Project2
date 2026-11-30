@@ -68,27 +68,24 @@ export default function GuidePage({ targetId }) {
     }
 
     return (
-        <>
-            <main className="guide-section">
-                <h2>Find your best fit.</h2>
-                <p>체형별로 어울리는 핏과 피해야 할 핏을 한눈에 확인하세요.</p>
-                <div className="fav-counter" aria-live="polite">
-                    <span className="fav-heart-icon" aria-hidden="true">♥</span>
-                    <span>내 즐겨찾기 (<span className="fav-count-num">{favorites.length}</span>)</span>
-                </div>
-                <div className="guide-grid">
-                    {bodyTypes.map(type => (
-                        <GuideCard
-                            key={type.id}
-                            type={type}
-                            favorite={favorites.includes(type.id)}
-                            targeted={targetId === type.id}
-                            onToggleFavorite={toggleFavorite}
-                        />
-                    ))}
-                </div>
-            </main>
-            <footer className="footer">© 2026 FIT FINDER</footer>
-        </>
+        <main className="guide-section">
+            <h2>Find your best fit.</h2>
+            <p>체형별로 어울리는 핏과 피해야 할 핏을 한눈에 확인하세요.</p>
+            <div className="fav-counter" aria-live="polite">
+                <span className="fav-heart-icon" aria-hidden="true">♥</span>
+                <span>내 즐겨찾기 (<span className="fav-count-num">{favorites.length}</span>)</span>
+            </div>
+            <div className="guide-grid">
+                {bodyTypes.map(type => (
+                    <GuideCard
+                        key={type.id}
+                        type={type}
+                        favorite={favorites.includes(type.id)}
+                        targeted={targetId === type.id}
+                        onToggleFavorite={toggleFavorite}
+                    />
+                ))}
+            </div>
+        </main>
     );
 }
