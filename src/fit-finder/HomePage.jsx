@@ -12,6 +12,7 @@ function getResult(answers) {
             totals[id] += points;
         }
     }
+    // 최고점이 같으면 bodyTypes에서 먼저 나오는 체형을 유지한다.
     return bodyTypes.reduce((best, next) => totals[next.id] > totals[best.id] ? next : best);
 }
 

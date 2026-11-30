@@ -802,6 +802,7 @@
 
 }
 
+/* 해시로 이동했을 때 고정 메뉴가 체형 선택과 진단 영역의 시작을 가리지 않도록 한다. */
 .fit-finder #body-type,
 .fit-finder #body-type-quiz {
   scroll-margin-top: 130px;
