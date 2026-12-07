@@ -3,6 +3,10 @@
 **웹프로그래밍 활용 기말 과제**입니다. 1학기에 HTML, CSS, JavaScript와 jQuery로 제작한 FIT FINDER의 홈, 핏 가이드, 스타일 팁, 프로젝트 소개 네 화면을 React 함수형 컴포넌트로 구현하였습니다.
 사용자는 퀴즈로 자신의 체형을 찾아보거나, 체형을 직접 선택해 어울리는 핏과 피할 핏을 비교할 수 있습니다.
 
+## 소개 영상
+
+[FIT FINDER 소개 영상 다운로드 (MP4, 2분 56초)](https://github.com/psy0635-ctrl/Web_Project2/releases/download/fit-finder-portfolio-v1/FIT_FINDER_demo.mp4)
+
 ## 실행 방법
 
 Git, Node.js, npm이 설치된 환경에서 아래 명령을 실행합니다. 실행 확인에 사용한 버전은 Node.js `24.19.0`, npm `11.17.0`입니다.
