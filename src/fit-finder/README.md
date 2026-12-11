@@ -5,7 +5,7 @@
 
 ## 소개 영상
 
-[FIT FINDER 소개 영상 다운로드 (MP4, 2분 56초)](https://github.com/psy0635-ctrl/Web_Project2/releases/download/fit-finder-portfolio-v1/FIT_FINDER_demo.mp4)
+[FIT FINDER 소개 영상 다운로드 (MP4, 2분 44.5초)](https://github.com/psy0635-ctrl/Web_Project2/releases/download/fit-finder-portfolio-v1/FIT_FINDER_Dark_Editorial_Final.mp4)
 
 ## 실행 방법
 
